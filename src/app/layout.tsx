@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Great_Vibes, Cormorant_Garamond, Playfair_Display, Lato, Prata } from "next/font/google";
+import { Geist, Geist_Mono, Great_Vibes, Cormorant_Garamond, Playfair_Display, Lato, Prata, Manrope } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 
@@ -43,24 +43,30 @@ const prata = Prata({
   weight: "400",
 });
 
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+});
+
 export const metadata: Metadata = {
-  title: "Memoraa' - Template Undangan Pernikahan",
-  description: "Koleksi template undangan pernikahan cetak eksklusif. Desain elegan dan premium untuk hari spesial Anda.",
-  keywords: ["undangan pernikahan", "template undangan", "wedding invitation", "undangan cetak", "kartu pernikahan"],
+  title: "Memoraa' — Undangan Pernikahan Cetak & Digital Premium",
+  description: "Template undangan pernikahan cetak & online premium. Detil eksklusif untuk hari istimewa Anda.",
+  keywords: ["undangan pernikahan", "template undangan", "wedding invitation", "undangan cetak", "undangan digital", "kartu pernikahan"],
   authors: [{ name: "Memoraa'" }],
   icons: {
     icon: "/ring.png",
   },
   openGraph: {
-    title: "Memoraa' - Template Undangan Pernikahan",
-    description: "Koleksi template undangan pernikahan cetak eksklusif.",
+    title: "Memoraa' — Undangan Pernikahan Cetak & Digital Premium",
+    description: "Koleksi template undangan cetak & digital elegan untuk hari istimewa Anda.",
     siteName: "Memoraa'",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Memoraa' - Template Undangan Pernikahan",
-    description: "Koleksi template undangan pernikahan cetak eksklusif.",
+    title: "Memoraa' — Undangan Pernikahan Cetak & Digital Premium",
+    description: "Koleksi template undangan cetak & digital elegan untuk hari istimewa Anda.",
   },
 };
 
@@ -70,9 +76,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="id" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${greatVibes.variable} ${cormorant.variable} ${playfair.variable} ${lato.variable} ${prata.variable} antialiased bg-background text-foreground`}
+        className={`${geistSans.variable} ${geistMono.variable} ${greatVibes.variable} ${cormorant.variable} ${playfair.variable} ${lato.variable} ${prata.variable} ${manrope.variable} antialiased bg-background text-foreground`}
       >
         {children}
         <Toaster />
