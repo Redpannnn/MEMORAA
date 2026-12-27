@@ -89,7 +89,7 @@ export const CONTACT = {
   "wa": "https://wa.me/6282133356710",
   "waText": "https://wa.me/6282133356710?text=Halo%2C%20saya%20tertarik%20dengan%20undangan%20dari%20Memoraa'.",
   "ig": "https://instagram.com/maesprtm_/",
-  "catalogUrl": "https://www.instagram.com/maesprtm_/",
+  "catalogUrl": "https://katalog.memoraa-invitation.my.id/",
   "tiktok": "https://tiktok.com/@tmprtm__",
   "demo": "https://template.memoraa-invitation.my.id/"
 }
