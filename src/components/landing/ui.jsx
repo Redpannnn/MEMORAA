@@ -31,7 +31,7 @@ export function SectionHead({ no, eyebrow, title, script, desc, dark = false }) 
     <div className="mx-auto max-w-2xl text-center">
       <Reveal>
         <div className="flex items-center justify-center gap-3">
-          <span className={`text-[11px] font-bold tracking-[0.3em] uppercase ${dark ? "text-gold-soft" : "text-clay"}`}>
+          <span className={`font-sans text-[11px] font-bold tracking-[0.3em] uppercase ${dark ? "text-gold-soft" : "text-clay"}`}>
             {no} — {eyebrow}
           </span>
           <span className={`h-px w-10 ${dark ? "bg-gold-soft/50" : "bg-clay/40"}`} />
