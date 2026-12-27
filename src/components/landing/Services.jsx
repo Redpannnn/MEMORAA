@@ -18,7 +18,7 @@ export default function Services() {
     <section id="layanan" className="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:py-32">
       <Reveal>
         <div className="flex items-center justify-center gap-3">
-          <span className="text-[11px] font-bold tracking-[0.3em] text-clay uppercase">01 — Dua Layanan Kami</span>
+          <span className="font-sans text-[11px] font-bold tracking-[0.3em] text-clay uppercase">01 — Dua Layanan Kami</span>
           <span className="h-px w-10 bg-clay/40" />
         </div>
       </Reveal>
